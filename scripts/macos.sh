@@ -34,3 +34,11 @@ sudo defaults write /Library/Preferences/SystemConfiguration/com.apple.captive.c
 
 # Install command line developer tools
 xcode-select --install
+
+# Disable Apple Intelligence personal knowledge graph
+sudo launchctl stop knowledgeconstructiond
+sudo launchctl disable gui/501/com.apple.knowledgeconstructiond
+sudo launchctl stop intelligenceplatformd
+sudo launchctl disable gui/501/com.apple.intelligenceplatformd
+rm -rf ~/Library/IntelligencePlatform/
+
